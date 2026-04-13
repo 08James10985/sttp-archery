@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Straight to the Point Archery</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="navbar-logo">
+    <div class="logo-icon">🏹</div>
+    <div class="logo-text">Straight to the <span>Point</span><br>Archery</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="classes.html">Classes</a></li>
+    <li><a href="private-lessons.html">Private Lessons</a></li>
+    <li><a href="instructors.html">Instructors</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html" class="active nav-cta">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <h1>Get In Touch</h1>
+  <p>Have questions about classes, private lessons, or anything else? We'd love to hear from you!</p>
+</div>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div>
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">
+              <strong>Address</strong>
+              <span>123 Archery Lane<br>Springfield, ST 00000</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">
+              <strong>Phone</strong>
+              <span>(555) 123-4567</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <span>info@sttparchery.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-item-text">
+              <strong>Hours of Operation</strong>
+              <span>Mon – Fri: 10:00 AM – 8:00 PM<br>Sat – Sun: 8:00 AM – 6:00 PM</span>
+            </div>
+          </div>
+          <div style="margin-top:28px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.2);">
+            <strong style="font-size:13px; opacity:0.7; font-family:'Montserrat',sans-serif; letter-spacing:1px;">FOLLOW US</strong>
+            <div class="social-links" style="margin-top:12px;">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Getting here -->
+        <div style="background:var(--cream); border-radius:var(--radius); padding:28px; margin-top:24px;">
+          <h4 style="color:var(--green-dark); font-size:16px; margin-bottom:14px;"><i class="fas fa-directions" style="color:var(--gold); margin-right:8px;"></i>Getting Here</h4>
+          <p style="font-size:14px; color:var(--text-light); margin-bottom:10px;"><strong>By Car:</strong> Take Highway 10 East, exit 24B, turn right on Archery Lane. Free parking available on-site.</p>
+          <p style="font-size:14px; color:var(--text-light);"><strong>By Bus:</strong> Routes 12 & 35 stop within 2 blocks. Bike racks available at the entrance.</p>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-card">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+          </div>
+          <div class="form-group">
+            <label for="subject">I'm interested in...</label>
+            <select id="subject" name="subject">
+              <option value="">Select a topic</option>
+              <option value="A101">A101 Basic Archery</option>
+              <option value="A102">A102 Intermediate Archery</option>
+              <option value="A103">A103 Advanced Archery</option>
+              <option value="private">Private Lessons</option>
+              <option value="youth">Youth Programs</option>
+              <option value="corporate">Corporate / Group Events</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width:100%; font-size:15px; padding:16px;">
+            <i class="fas fa-paper-plane" style="margin-right:8px;"></i>Send Message
+          </button>
+        </form>
+        <div id="successMsg" style="display:none; margin-top:20px; background:var(--green-light); border:1px solid var(--green); border-radius:8px; padding:16px; text-align:center; color:var(--green-dark);">
+          <i class="fas fa-check-circle" style="font-size:24px; margin-bottom:8px; display:block;"></i>
+          <strong>Message sent!</strong><br>We'll get back to you within 1–2 business days.
+        </div>
+      </div>
+    </div>
+
+    <!-- Map placeholder -->
+    <div class="map-placeholder" style="margin-top:40px;">
+      <i class="fas fa-map-marked-alt"></i>
+      <p style="font-size:16px; font-weight:600;">Interactive Map</p>
+      <p>123 Archery Lane, Springfield, ST 00000</p>
+      <p style="font-size:12px; margin-top:8px;">(Google Maps embed goes here)</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">Straight to the <span>Point</span> Archery</div>
+      <p>Springfield's premier archery center since 2010.</p>
+      <div class="social-links" style="margin-top:20px;">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul>
+      <li><a href="index.html">Home</a></li><li><a href="classes.html">Classes</a></li>
+      <li><a href="private-lessons.html">Private Lessons</a></li><li><a href="instructors.html">Instructors</a></li>
+      <li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><i class="fas fa-map-marker-alt" style="color:var(--gold); margin-right:8px;"></i>123 Archery Lane, Springfield</li>
+      <li><i class="fas fa-phone" style="color:var(--gold); margin-right:8px;"></i>(555) 123-4567</li>
+      <li><i class="fas fa-envelope" style="color:var(--gold); margin-right:8px;"></i>info@sttparchery.com</li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Straight to the Point Archery | <a href="about.html#policy" style="color:var(--gold);">Nondiscriminatory Policy</a></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('successMsg').style.display = 'block';
+}
+</script>
+</body>
+</html>
